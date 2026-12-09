@@ -1,0 +1,29 @@
+name: smart_analytics_kit
+description: Offline local event + funnel analytics engine for Flutter — bounded event ring buffer, sessions, funnel conversion and a themed event log, with a sink interface so the host app owns transport.
+version: 0.1.0
+homepage: https://github.com/Keshab1997/smart_analytics_kit
+repository: https://github.com/Keshab1997/smart_analytics_kit
+issue_tracker: https://github.com/Keshab1997/smart_analytics_kit/issues
+topics:
+  - analytics
+  - telemetry
+  - funnel
+  - offline-first
+  - events
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
